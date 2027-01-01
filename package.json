@@ -1,0 +1,16 @@
+{
+  "name": "wort-scheduler",
+  "version": "0.1.0",
+  "description": "Offline spaced repetition for language exercises with mergeable progress.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node example.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
